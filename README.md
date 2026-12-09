@@ -187,5 +187,5 @@ const pranav = {
 ## 💡 Today's Coding Wisdom
 
 <!--QUOTE_START-->
-> 💡 Knowledge is power. – Francis Bacon
+> 💡 Simplicity is the soul of efficiency. – Austin Freeman
 <!--QUOTE_END-->
