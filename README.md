@@ -187,5 +187,5 @@ const pranav = {
 ## 💡 Today's Coding Wisdom
 
 <!--QUOTE_START-->
-> 💡 Code never lies, comments sometimes do. – Ron Jeffries
+> 💡 Programs must be written for people to read, and only incidentally for machines to execute. – Harold Abelson
 <!--QUOTE_END-->
