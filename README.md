@@ -187,5 +187,5 @@ const pranav = {
 ## 💡 Today's Coding Wisdom
 
 <!--QUOTE_START-->
-> 💡 First, solve the problem. Then, write the code. – John Johnson
+> 💡 Make it work, make it right, make it fast. – Kent Beck
 <!--QUOTE_END-->
