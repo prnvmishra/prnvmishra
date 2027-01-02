@@ -187,5 +187,5 @@ const pranav = {
 ## 💡 Today's Coding Wisdom
 
 <!--QUOTE_START-->
-> 💡 Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. – Dan Salomon
+> 💡 Debugging is twice as hard as writing the code in the first place. – Brian W. Kernighan
 <!--QUOTE_END-->
